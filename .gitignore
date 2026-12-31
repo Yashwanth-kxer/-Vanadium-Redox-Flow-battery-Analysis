@@ -1,0 +1,32 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment and credentials
+.env
+.streamlit/secrets.toml
+
+# Experimental data
+*.xlsx
+*.xls
+*.csv
+*.DTA
+*.mpr
+
+# Generated reports
+reports/
+output/
+generated_reports/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
